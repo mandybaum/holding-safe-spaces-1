@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fast geschafft – Holding Safe Spaces</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --graphite: #1D1F23;
+    --graphite-soft: #25272C;
+    --slate: #4F6272;
+    --lavender: #C7C9DE;
+    --offwhite: #F6F7F8;
+    --berry: #8B1E4B;
+    --berry-soft: #A53661;
+    --muted: rgba(246,247,248,0.55);
+    --hairline: rgba(199,201,222,0.18);
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--graphite);
+    color: var(--offwhite);
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 24px;
+  }
+  h1, h2, .serif {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    line-height: 1.15;
+  }
+  em { font-style: italic; color: var(--berry-soft); }
+
+  .card {
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--berry-soft);
+    font-weight: 400;
+    margin-bottom: 20px;
+  }
+
+  .icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 1px solid var(--berry);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 28px;
+    font-size: 22px;
+  }
+
+  h1 {
+    font-size: clamp(28px, 5vw, 40px);
+    margin-bottom: 24px;
+  }
+
+  .divider {
+    width: 56px;
+    height: 1px;
+    background: var(--berry);
+    margin: 0 auto 28px;
+  }
+
+  p {
+    font-size: 16px;
+    color: var(--lavender);
+    line-height: 1.7;
+    margin-bottom: 16px;
+  }
+
+  .highlight-box {
+    background: var(--graphite-soft);
+    border: 1px solid var(--hairline);
+    border-radius: 8px;
+    padding: 20px 28px;
+    margin: 28px 0;
+    text-align: left;
+  }
+  .highlight-box p {
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+  .highlight-box p:last-child { margin-bottom: 0; }
+  .highlight-box strong {
+    color: var(--offwhite);
+    font-weight: 400;
+  }
+
+  .warm-close {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 18px;
+    color: var(--offwhite);
+    margin-top: 32px;
+    padding-top: 28px;
+    border-top: 1px solid var(--hairline);
+  }
+
+  .logo {
+    margin-top: 48px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 16px;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <p class="eyebrow">Holding Safe Spaces · 21. Juni 2026</p>
+
+    <div class="icon">✉</div>
+
+    <h1>Fast geschafft —<br><em>schau gleich in dein Postfach.</em></h1>
+
+    <div class="divider"></div>
+
+    <p>Ich habe dir gerade eine Bestätigungs-E-Mail geschickt. Klick auf den Link darin, und du bist dabei.</p>
+
+    <div class="highlight-box">
+      <p><strong>Absender:</strong> hallo@mandybaum.de</p>
+      <p><strong>Betreff:</strong> Bestätige deine Anmeldung für Holding Safe Spaces</p>
+      <p style="margin-top:10px; color: var(--muted);">Nicht im Posteingang? Bitte schau auch im Spam-Ordner nach — und verschieb die Mail dann in deinen Posteingang, damit du meine Nachrichten sicher erreichst.</p>
+    </div>
+
+    <p class="warm-close">Ich freue mich so, dass du dabei bist.<br>Bis zum 21. Juni — Mandy</p>
+
+    <p class="logo">Mandy Baum</p>
+  </div>
+</body>
+</html>
